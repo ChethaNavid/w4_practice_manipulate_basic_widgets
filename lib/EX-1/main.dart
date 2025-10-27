@@ -11,7 +11,17 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(
+        body: Center(
+          child: Text(
+            "Hello my name is Navid!",
+          style: TextStyle(
+            color: Colors.orange, 
+            fontSize: 50,
+          )),
+        ),
+      ),
     );
   }
 }

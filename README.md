@@ -1,16 +1,9 @@
 # w4_practice_manipulate_basic_widgets
 
-A new Flutter project.
-
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Exercise 1: flutter run -t lib/EX-1/main.dart
+Exercise 2: flutter run -t lib/EX-2/main.dart
+Exercise 3: flutter run -t lib/EX-3/main.dart
+Exercise 4: flutter run -t lib/EX-4/main.dart
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
